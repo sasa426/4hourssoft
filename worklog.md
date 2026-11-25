@@ -1,5 +1,15 @@
 # Work Log
 
+## 2026-11-26
+### Create Image to PDF app page and support page (005)
+- **Purpose**: App Store의 마케팅 URL(404)과 지원 URL을 1.0.3부터 이 사이트의 페이지로 연결하기 위해 앱 소개 페이지와 지원 페이지 생성
+- **Details**:
+  - `apps/image-to-pdf/index.html`(앱 소개, 영어)과 `support005.html`(자주 묻는 질문, 영어, `support027.html` 구조) 추가
+  - 기능 설명은 1.0.3 스토어 영어 설명 안에서만 작성(사진 최대 50장, 순서 변경, A4/Letter, 기기 안 변환, 광고 포함 무료)
+  - 다른 페이지와 `apps/image-to-pdf/app-ads.txt`는 수정하지 않음
+  - URL: https://4hourssoft.com/apps/image-to-pdf/ · https://4hourssoft.com/support005.html
+- **Status**: Completed (푸시 전 검수 대기)
+
 ## 2026-11-10
 ### Rename 중개콩 → 공중콩 in privacy015.html
 - **Purpose**: 앱 이름이 2026-11-08에 '공중콩(GongjungKong)'으로 바뀌어 개인정보처리방침의 앱 이름 표기를 맞춤
