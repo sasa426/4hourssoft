@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>4hours Soft - Mobile App Development Company</title>
+    <link rel="canonical" href="https://4hourssoft.com/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -665,6 +666,14 @@
             color: var(--gray-600);
         }
 
+        .product-highlight { background: #fff; }
+        .product-highlight .product-card { display: flex; align-items: center; gap: 2rem; max-width: 800px; margin: 2rem auto 0; padding: 2rem; background: #f8fafc; border: 1px solid var(--gray-200); border-radius: 20px; }
+        .product-highlight .product-card img { width: 88px; height: 88px; border-radius: 20px; flex: none; }
+        .product-highlight .product-card h3 { font-size: 1.4rem; color: var(--gray-900); margin: 0 0 .4rem; }
+        .product-highlight .product-card p { color: var(--gray-600); margin-bottom: .7rem; }
+        .product-highlight .product-card a { color: var(--primary-dark); font-weight: 700; }
+        @media (max-width: 600px) { .product-highlight .product-card { flex-direction: column; align-items: flex-start; padding: 1.5rem; } }
+
         /* Responsive */
         @media (max-width: 768px) {
             .nav-links {
@@ -731,6 +740,7 @@
             <a href="index.html" class="logo">4hours Soft</a>
             <ul class="nav-links">
                 <li><a href="#services">Services</a></li>
+                <li><a href="#apps">Apps</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -828,6 +838,24 @@
         </div>
     </section>
 
+    <section id="apps" class="product-highlight">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Apps</span>
+                <h2 class="section-title">Apps we make</h2>
+                <p class="section-subtitle">Simple tools for moments that matter.</p>
+            </div>
+            <div class="product-card">
+                <img src="apps/led-banner/assets/app-icon.webp" width="88" height="88" alt="LED Banner app icon" loading="lazy">
+                <div>
+                    <h3>LED Banner - Scroll Master</h3>
+                    <p>Turn your phone into a full-screen LED sign for concerts, airport pickups, and gatherings.</p>
+                    <a href="apps/led-banner/">Explore LED Banner</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="about" class="about">
         <div class="container">
             <div class="section-header reveal">
@@ -887,6 +915,7 @@
             <div class="footer-logo">4hours Soft</div>
             <div class="footer-links">
                 <a href="index.html">Home</a>
+                <a href="apps/led-banner/">LED Banner</a>
                 <a href="privacy.html">Privacy Policy</a>
                 <a href="mailto:4hours.soft@gmail.com">Contact</a>
             </div>
