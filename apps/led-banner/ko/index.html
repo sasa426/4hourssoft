@@ -1,42 +1,218 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>LED 전광판 앱 | 콘서트 응원·공항 마중 | 4hours Soft</title>
-    <meta name="description" content="휴대폰 화면을 LED 전광판으로 바꿔 보세요. 문구 3개, 글자색 8가지, 글로우·네온 효과를 고르고 스크롤하거나 고정해 전체 화면으로 보여줍니다.">
-    <link rel="canonical" href="https://4hourssoft.com/apps/led-banner/ko/">
-    <link rel="alternate" hreflang="en" href="https://4hourssoft.com/apps/led-banner/">
-    <link rel="alternate" hreflang="ko" href="https://4hourssoft.com/apps/led-banner/ko/">
-    <link rel="alternate" hreflang="ja" href="https://4hourssoft.com/apps/led-banner/ja/">
-    <link rel="alternate" hreflang="x-default" href="https://4hourssoft.com/apps/led-banner/">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="LED 전광판 앱 | 콘서트 응원·공항 마중 | 4hours Soft">
-    <meta property="og:description" content="휴대폰 화면을 LED 전광판으로 바꿔 보세요. 문구 3개, 글자색 8가지, 글로우·네온 효과를 고르고 스크롤하거나 고정해 전체 화면으로 보여줍니다.">
-    <meta property="og:url" content="https://4hourssoft.com/apps/led-banner/ko/">
-    <meta property="og:image" content="https://4hourssoft.com/apps/led-banner/assets/screen-banner-ko.webp">
-    <link rel="icon" href="../assets/app-icon.webp" type="image/webp">
-    <link rel="stylesheet" href="../site.css">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"LED 전광판 - 스크롤 마스터","description":"휴대폰 화면을 LED 전광판으로 바꿔 보세요. 문구 3개, 글자색 8가지, 글로우·네온 효과를 고르고 스크롤하거나 고정해 전체 화면으로 보여줍니다.","url":"https://4hourssoft.com/apps/led-banner/ko/","image":"https://4hourssoft.com/apps/led-banner/assets/app-icon.webp","publisher":{"@type":"Organization","name":"4hours Soft","url":"https://4hourssoft.com/"},"operatingSystem":"iOS, iPadOS","applicationCategory":"EntertainmentApplication","downloadUrl":"https://apps.apple.com/kr/app/led-%EC%A0%84%EA%B4%91%ED%8C%90-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EB%A7%88%EC%8A%A4%ED%84%B0/id6473663813","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW","url":"https://apps.apple.com/kr/app/led-%EC%A0%84%EA%B4%91%ED%8C%90-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EB%A7%88%EC%8A%A4%ED%84%B0/id6473663813"}}</script>
-</head>
-<body>
-    <header class="site-nav"><div class="wrap"><a class="brand" href="https://4hourssoft.com/">4hours Soft</a><nav aria-label="Languages and site"><a href="https://4hourssoft.com/apps/led-banner/">English</a> <a href="https://4hourssoft.com/apps/led-banner/ko/" aria-current="page">한국어</a> <a href="https://4hourssoft.com/apps/led-banner/ja/">日本語</a> <a href="https://4hourssoft.com/">홈</a></nav></div></header>
+    <meta
+      name="description"
+      content="휴대폰 화면을 LED 전광판으로 바꿔 보세요. 문구 3개, 글자색 8가지, 글로우·네온 효과를 고르고 스크롤하거나 고정해 전체 화면으로 보여줍니다."
+    />
+    <link rel="canonical" href="https://4hourssoft.com/apps/led-banner/ko/" />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://4hourssoft.com/apps/led-banner/"
+    />
+    <link
+      rel="alternate"
+      hreflang="ko"
+      href="https://4hourssoft.com/apps/led-banner/ko/"
+    />
+    <link
+      rel="alternate"
+      hreflang="ja"
+      href="https://4hourssoft.com/apps/led-banner/ja/"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://4hourssoft.com/apps/led-banner/"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="LED 전광판 앱 | 콘서트 응원·공항 마중 | 4hours Soft"
+    />
+    <meta
+      property="og:description"
+      content="휴대폰 화면을 LED 전광판으로 바꿔 보세요. 문구 3개, 글자색 8가지, 글로우·네온 효과를 고르고 스크롤하거나 고정해 전체 화면으로 보여줍니다."
+    />
+    <meta
+      property="og:url"
+      content="https://4hourssoft.com/apps/led-banner/ko/"
+    />
+    <meta
+      property="og:image"
+      content="https://4hourssoft.com/apps/led-banner/assets/screen-banner-ko.webp"
+    />
+    <link rel="icon" href="../assets/app-icon.webp" type="image/webp" />
+    <link rel="stylesheet" href="../site.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "LED 전광판 - 스크롤 마스터",
+        "description": "휴대폰 화면을 LED 전광판으로 바꿔 보세요. 문구 3개, 글자색 8가지, 글로우·네온 효과를 고르고 스크롤하거나 고정해 전체 화면으로 보여줍니다.",
+        "url": "https://4hourssoft.com/apps/led-banner/ko/",
+        "image": "https://4hourssoft.com/apps/led-banner/assets/app-icon.webp",
+        "publisher": {
+          "@type": "Organization",
+          "name": "4hours Soft",
+          "url": "https://4hourssoft.com/"
+        },
+        "operatingSystem": "iOS, iPadOS",
+        "applicationCategory": "EntertainmentApplication",
+        "downloadUrl": "https://apps.apple.com/kr/app/led-%EC%A0%84%EA%B4%91%ED%8C%90-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EB%A7%88%EC%8A%A4%ED%84%B0/id6473663813",
+        "inLanguage": "ko",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "url": "https://apps.apple.com/kr/app/led-%EC%A0%84%EA%B4%91%ED%8C%90-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EB%A7%88%EC%8A%A4%ED%84%B0/id6473663813"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-nav">
+      <div class="wrap">
+        <a class="brand" href="https://4hourssoft.com/">4hours Soft</a>
+        <nav aria-label="Languages and site">
+          <a href="https://4hourssoft.com/apps/led-banner/">English</a>
+          <a
+            href="https://4hourssoft.com/apps/led-banner/ko/"
+            aria-current="page"
+            >한국어</a
+          >
+          <a href="https://4hourssoft.com/apps/led-banner/ja/">日本語</a>
+          <a href="https://4hourssoft.com/">홈</a>
+        </nav>
+      </div>
+    </header>
     <main>
-        <section class="hero"><div class="wrap hero-grid"><div>
-            <div class="identity"><img src="../assets/app-icon.webp" alt="" width="64" height="64"><div><span class="eyebrow">4hours Soft</span></div></div>
-            <h1>LED 전광판 -<br>스크롤 마스터</h1><p class="lede">휴대폰을 LED 전광판으로 바꿔 보세요. 콘서트 응원 문구나 공항에서 마중할 사람의 이름을 흐르는 글씨로 화면 가득 보여주세요. 멀리서도 알아보기 쉬운 전광판을 만들 수 있습니다.</p>
-            <a class="cta" href="https://apps.apple.com/kr/app/led-%EC%A0%84%EA%B4%91%ED%8C%90-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EB%A7%88%EC%8A%A4%ED%84%B0/id6473663813">App Store에서 받기</a><p class="status">iPhone과 iPad에서 App Store를 통해 무료로 받을 수 있습니다.</p>
-        </div><figure><img class="hero-shot" src="../assets/screen-banner-ko.webp" width="540" height="1200" alt="점무늬 배경에 청록색 네온으로 안녕하세요, 사랑해요, 이모티콘을 전체 화면에 표시한 LED 전광판"><figcaption>Android 앱 화면 · 전체 화면 전광판</figcaption></figure></div></section>
-        <div class="wrap content">
-            <section class="how" aria-labelledby="how-title"><h2 id="how-title">전광판 만드는 방법</h2><ol><li>문구 탭에 보여줄 내용을 최대 3개까지 입력합니다.</li><li>스타일 탭에서 8가지 글자색과 기본·글로우·네온 효과를 고릅니다. 스크롤하거나 고정해서 보여줄 수도 있습니다.</li><li>미리보기를 확인한 뒤 전광판 시작을 눌러 전체 화면으로 띄웁니다.</li></ol></section>
-            <section aria-labelledby="features-title"><h2 id="features-title">원하는 대로 꾸미기</h2><div class="features"><article class="feature"><h3>문구 최대 3개</h3><p>인사말, 이름, 짧은 응원 문구를 줄마다 나눠 적으세요.</p></article><article class="feature"><h3>색과 빛 효과</h3><p>글자색 8가지와 기본·글로우·네온 효과를 고를 수 있습니다.</p></article><article class="feature"><h3>움직임 선택</h3><p>스크롤·점멸로 움직이거나, 고정해서 또렷하게 보여주세요.</p></article></div></section>
-            <section aria-labelledby="shots-title"><h2 id="shots-title">앱 화면 보기</h2><div class="screens">
-                <figure><img src="../assets/screen-editor-ko.webp" alt="문구 3개 미리보기와 글자색 8가지, 네온 효과, 움직임 선택, 전광판 시작 버튼이 보이는 LED 전광판 편집 화면" width="540" height="1200" loading="lazy"><figcaption>Android 앱 화면 · 한국어 편집 화면</figcaption></figure>
-            </div></section>
-            <section class="use" aria-labelledby="uses-title"><h2 id="uses-title">이럴 때 써 보세요</h2><ul><li>콘서트에서 “민지야, 오늘도 응원해!” 같은 문구를 보여줄 때</li><li>공항에서 “WELCOME JIN”처럼 마중할 사람의 이름을 띄울 때</li><li>모임에서 환영 인사나 안내 문구를 전할 때</li></ul></section>
-            <section class="availability" aria-labelledby="available-title"><h2 id="available-title">앱 받기</h2><p>iPhone과 iPad에서 App Store를 통해 무료로 받을 수 있습니다. <a href="https://apps.apple.com/kr/app/led-%EC%A0%84%EA%B4%91%ED%8C%90-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EB%A7%88%EC%8A%A4%ED%84%B0/id6473663813">App Store에서 받기</a></p><p>Android판은 현재 초대받은 Google Play 테스터에게 제공됩니다.</p></section>
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <div class="identity">
+              <img
+                src="../assets/app-icon.webp"
+                alt=""
+                width="64"
+                height="64"
+              />
+              <div><span class="eyebrow">4hours Soft</span></div>
+            </div>
+            <h1>LED 전광판 -<br />스크롤 마스터</h1>
+            <p class="lede">
+              휴대폰을 LED 전광판으로 바꿔 보세요. 콘서트 응원 문구나 공항에서
+              마중할 사람의 이름을 흐르는 글씨로 화면 가득 보여주세요. 멀리서도
+              알아보기 쉬운 전광판을 만들 수 있습니다.
+            </p>
+            <a
+              class="cta"
+              href="https://apps.apple.com/kr/app/led-%EC%A0%84%EA%B4%91%ED%8C%90-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EB%A7%88%EC%8A%A4%ED%84%B0/id6473663813"
+              >App Store에서 받기</a
+            >
+            <p class="status">
+              iPhone과 iPad에서 App Store를 통해 무료로 받을 수 있습니다.
+            </p>
+          </div>
+          <figure>
+            <img
+              class="hero-shot"
+              src="../assets/screen-banner-ko.webp"
+              width="540"
+              height="1200"
+              alt="점무늬 배경에 청록색 네온으로 안녕하세요, 사랑해요, 이모티콘을 전체 화면에 표시한 LED 전광판"
+            />
+            <figcaption>Android 앱 화면 · 전체 화면 전광판</figcaption>
+          </figure>
         </div>
+      </section>
+      <div class="wrap content">
+        <section class="how" aria-labelledby="how-title">
+          <h2 id="how-title">전광판 만드는 방법</h2>
+          <ol>
+            <li>문구 탭에 보여줄 내용을 최대 3개까지 입력합니다.</li>
+            <li>
+              스타일 탭에서 8가지 글자색과 기본·글로우·네온 효과를 고릅니다.
+              스크롤하거나 고정해서 보여줄 수도 있습니다.
+            </li>
+            <li>
+              미리보기를 확인한 뒤 전광판 시작을 눌러 전체 화면으로 띄웁니다.
+            </li>
+          </ol>
+        </section>
+        <section aria-labelledby="features-title">
+          <h2 id="features-title">원하는 대로 꾸미기</h2>
+          <div class="features">
+            <article class="feature">
+              <h3>문구 최대 3개</h3>
+              <p>인사말, 이름, 짧은 응원 문구를 줄마다 나눠 적으세요.</p>
+            </article>
+            <article class="feature">
+              <h3>색과 빛 효과</h3>
+              <p>글자색 8가지와 기본·글로우·네온 효과를 고를 수 있습니다.</p>
+            </article>
+            <article class="feature">
+              <h3>움직임 선택</h3>
+              <p>스크롤·점멸로 움직이거나, 고정해서 또렷하게 보여주세요.</p>
+            </article>
+          </div>
+        </section>
+        <section aria-labelledby="shots-title">
+          <h2 id="shots-title">앱 화면 보기</h2>
+          <div class="screens">
+            <figure>
+              <img
+                src="../assets/screen-editor-ko.webp"
+                alt="문구 3개 미리보기와 글자색 8가지, 네온 효과, 움직임 선택, 전광판 시작 버튼이 보이는 LED 전광판 편집 화면"
+                width="540"
+                height="1200"
+                loading="lazy"
+              />
+              <figcaption>Android 앱 화면 · 한국어 편집 화면</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="use" aria-labelledby="uses-title">
+          <h2 id="uses-title">이럴 때 써 보세요</h2>
+          <ul>
+            <li>콘서트에서 “민지야, 오늘도 응원해!” 같은 문구를 보여줄 때</li>
+            <li>공항에서 “WELCOME JIN”처럼 마중할 사람의 이름을 띄울 때</li>
+            <li>모임에서 환영 인사나 안내 문구를 전할 때</li>
+          </ul>
+        </section>
+        <section class="availability" aria-labelledby="available-title">
+          <h2 id="available-title">앱 받기</h2>
+          <p>
+            iPhone과 iPad에서 App Store를 통해 무료로 받을 수 있습니다.
+            <a
+              href="https://apps.apple.com/kr/app/led-%EC%A0%84%EA%B4%91%ED%8C%90-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EB%A7%88%EC%8A%A4%ED%84%B0/id6473663813"
+              >App Store에서 받기</a
+            >
+          </p>
+          <p>Android판은 현재 초대받은 Google Play 테스터에게 제공됩니다.</p>
+        </section>
+      </div>
     </main>
-    <footer class="site-footer"><div class="wrap"><p>© 2026 4hours Soft</p><p><a href="https://4hourssoft.com/">홈</a> · <a href="https://4hourssoft.com/ledbanner-privacy.html">개인정보처리방침</a> · <span id="support"><!--email_off--><a href="mailto:4hours.soft@gmail.com">앱 사용 문의</a><!--/email_off--></span></p></div></footer>
-</body>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© 2026 4hours Soft</p>
+        <p>
+          <a href="https://4hourssoft.com/">홈</a> ·
+          <a href="https://4hourssoft.com/ledbanner-privacy.html"
+            >개인정보처리방침</a
+          >
+          ·
+          <span id="support"
+            ><!--email_off--><a href="mailto:4hours.soft@gmail.com"
+              >앱 사용 문의</a
+            ><!--/email_off--></span
+          >
+        </p>
+      </div>
+    </footer>
+  </body>
 </html>
