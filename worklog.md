@@ -8,8 +8,9 @@
   - 틀은 `apps/image-to-pdf/index.html`. 문장은 1.0.6 스토어 영어·한국어 설명과 `privacy001.html` 안에서만 작성
   - `support001.html`은 없어 Support 링크를 넣지 않음. 다른 페이지는 수정하지 않음
   - 한국어 검토 반영: 쓰임새·기타 기능·코드 종류를 소제목으로 나누고, 개인정보 문장을 `privacy001.html` 원문에 맞춰 고침(영어·한국어)
+  - 독립 검수 반영: 연속 스캔일 때라는 조건과 켜는 단계, 광고 문장 추가(영어·한국어)
   - URL: https://4hourssoft.com/apps/qr-scanner/ · https://4hourssoft.com/apps/qr-scanner/ko/
-- **Status**: Completed (검수와 병합 전, 미공개)
+- **Status**: Completed
 
 ## 2026-11-26
 ### Create Image to PDF app page and support page (005)
