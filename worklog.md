@@ -1,5 +1,15 @@
 # Work Log
 
+## 2026-12-24
+### Create QR Scanner app page (001), English and Korean
+- **Purpose**: App Store의 '개발자 웹사이트' 링크(`/apps/qr-scanner`)가 404로 열려 앱 소개 페이지를 생성
+- **Details**:
+  - `apps/qr-scanner/index.html`(영어)과 `apps/qr-scanner/ko/index.html`(한국어) 추가, `sitemap.xml`에 두 주소 추가
+  - 틀은 `apps/image-to-pdf/index.html`. 문장은 1.0.6 스토어 영어·한국어 설명과 `privacy001.html` 안에서만 작성
+  - `support001.html`은 없어 Support 링크를 넣지 않음. 다른 페이지는 수정하지 않음
+  - URL: https://4hourssoft.com/apps/qr-scanner/ · https://4hourssoft.com/apps/qr-scanner/ko/
+- **Status**: Completed (검수와 병합 전, 미공개)
+
 ## 2026-11-26
 ### Create Image to PDF app page and support page (005)
 - **Purpose**: App Store의 마케팅 URL(404)과 지원 URL을 1.0.3부터 이 사이트의 페이지로 연결하기 위해 앱 소개 페이지와 지원 페이지 생성
